@@ -67,7 +67,7 @@ def run_snr(aperture, temperature, diff_limit, mode, extime, template, is_model,
             f"Available keys: {', '.join(map(str, spec_dict))}"
         )
     spec = spec_dict[template]
-    wave = np.asarray(spec.wave)
+    wave = np.asarray(spec.wave, type = float) 
     flux = np.array(spec.flux, dtype=float)  # copy: never mutate the library
  
     used_distance = None
