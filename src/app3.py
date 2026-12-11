@@ -490,12 +490,11 @@ def index():
                 .classes("w-full")
 
         run_btn = ui.button("Calculate S/N Ratio", icon="calculate") \
-																								 
             .classes("w-full mt-2")
         dl_txt = ui.button("Download S/N Ratio table (.txt)", icon="download") \
-            .props("outline").classes("w-full mt-2")
+            .props("outline no-caps").classes("w-full mt-2")
         dl_html = ui.button("Download interactive plot (.html)", icon="download") \
-            .props("outline").classes("w-full mt-2")
+            .props("outline no-caps").classes("w-full mt-2")
         dl_txt.disable()
         dl_html.disable()
 
